@@ -22,7 +22,7 @@ export function Footer() {
             Privacy Policy
           </a>
           <a
-            href="https://eightfold.ai/security/"
+            href="https://eightfold.ai/trial-terms-of-service/"
             className="text-sm text-gray-300 hover:text-white transition-colors duration-200 cursor-pointer"
           >
             Terms of Service
