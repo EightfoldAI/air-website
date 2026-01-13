@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://eightfold.ai/products/ai-Interviewer/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://eightfold.ai/products/ai-Interviewer/",
+      "permanent": true
+    }
+  ]
+}
+
